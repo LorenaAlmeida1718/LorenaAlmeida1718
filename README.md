@@ -1,6 +1,6 @@
-<!-- Banner Topo (Flamengo Preto & Rosa) -->
+<!-- Banner Topo -->
 <p align="center">
-  <img src="./banner.jpg" alt="Lore - Flamengo" width="100%" />
+  <img src="./banner.jpg" alt="Lore" width="100%" />
 </p>
 
 <br/>
