@@ -1,7 +1,4 @@
 <!-- Banner Topo -->
-<p align="center">
-  <img src="./banner.jpg" alt="Lore" width="100%" />
-</p>
 
 <br/>
 
