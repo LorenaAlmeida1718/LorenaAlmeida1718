@@ -14,7 +14,6 @@
 
 ```json
 {
-  "user": "Lore",
   "gosto_de": [
     "Futebol ⚽",
     "Anime 🎌",
