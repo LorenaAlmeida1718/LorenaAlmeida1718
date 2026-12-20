@@ -1,6 +1,6 @@
 <!-- Nome Animado -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=45&duration=3000&pause=1500&color=E91E63&center=true&vCenter=true&width=600&height=70&lines=ÉGUA" alt="Égua" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=45&duration=3000&pause=1500&color=E91E63&center=true&vCenter=true&width=600&height=70&lines=LORE" alt="Lore" />
 </p>
 
 <!-- Interesses Aparecendo com Animação -->
